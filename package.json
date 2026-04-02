@@ -1,0 +1,17 @@
+{
+  "name": "ip-address-analysis-dashboard",
+  "version": "1.0.0",
+  "description": "Full-stack IP address analysis dashboard",
+  "scripts": {
+    "start": "concurrently \"cd ip_dashboard_backend && python app.py\" \"cd ip_dashboard_frontend && npm start\"",
+    "install-deps": "cd ip_dashboard_backend && pip install -r requirements.txt && cd ../ip_dashboard_frontend && npm install",
+    "backend": "cd ip_dashboard_backend && python app.py",
+    "frontend": "cd ip_dashboard_frontend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["ip-analysis", "dashboard", "flask", "react"],
+  "author": "",
+  "license": "MIT"
+}

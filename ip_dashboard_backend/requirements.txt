@@ -1,0 +1,8 @@
+Flask
+Flask-Cors
+Flask-SQLAlchemy
+pandas
+pytz
+requests
+beautifulsoup4
+PyMuPDF 
